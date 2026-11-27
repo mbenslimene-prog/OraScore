@@ -15,7 +15,6 @@ async function handler(req, res) {
       db("couverture_profils?select=*"),
     ]);
     return res.status(200).json({ ok: true, candidatures, licences, historique, couverture,
-                                  driveConfigure: Boolean(process.env.DRIVE_URL),
                                   clesConfigurees: Boolean(process.env.EA_KEYS) });
   } catch (e) {
     console.error("admin data:", e.message);

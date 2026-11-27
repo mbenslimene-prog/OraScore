@@ -84,10 +84,12 @@ function titulaire(c) {
   return c.societe ? `${nom} (${c.societe})` : nom;
 }
 
-// ZIP diffusé par le lien Google Drive : À METTRE À JOUR à chaque nouveau ZIP (sha256sum du fichier)
+// ZIP publié sur GitHub Releases (orascore-io/telechargement) : À METTRE À JOUR à chaque nouveau ZIP
+// (sha256sum du fichier) ; même lien dans index.html (boutons « Télécharger »)
 const ZIP = {
   nom: "OraScore_Pro_v1.2.0_Portable.zip",
-  sha256: "6e9996fa69796d1536f07f0ab0e6ce762bd2d7d967e82a97ed7a716906761e98",
+  sha256: "2a4dd3f25a99ae8d853d9084911640932784eb5081ccec9268e274de8ad93b40",
+  url: "https://github.com/orascore-io/telechargement/releases/latest/download/OraScore_Pro_v1.2.0_Portable.zip",
 };
 
 // ── Modèles d'e-mails (relus et modifiables dans la page avant l'envoi) ──────
@@ -101,8 +103,8 @@ function modeleAcceptation(c, numero) {
 Merci de rejoindre le programme Early Adopter d'OraScore ! Voici tout ce qu'il vous faut pour démarrer.
 
 1. Télécharger OraScore
-Lien : ${env("DRIVE_URL")}
-Le fichier fait environ 120 Mo. Google affiche « Impossible d'analyser ce fichier pour détecter des virus » : c'est normal pour un fichier de cette taille, cliquez sur « Télécharger quand même ».
+Lien : ${ZIP.url}
+Le fichier fait environ 120 Mo.
 Pour vérifier que le fichier est intact (facultatif), son empreinte SHA-256 doit être :
 ${ZIP.sha256}
 - Windows (PowerShell) : Get-FileHash ${ZIP.nom}
@@ -111,6 +113,7 @@ ${ZIP.sha256}
 2. Votre licence (offre Équipe, jusqu'à 25 bases, à vie)
 Titulaire : ${titulaire(c)}
 Clé : ${cleLicence(numero)}
+Vous avez déjà installé l'essai gratuit ? Inutile de retélécharger : relancez 1_DEMARRER_OraScore.bat, décochez « Version d'évaluation » et saisissez ce titulaire et cette clé (sous Linux : dans app/config/licence.yaml, à la place de EVALUATION). Vos bases et vos rapports sont conservés.
 
 3. Installer
 - Windows : décompressez le ZIP, puis double-cliquez sur 1_DEMARRER_OraScore.bat. Laissez l'assistant vous guider : licence, déclaration de vos bases, test de connexion, première analyse, planification. Aucune installation ni droit d'administrateur nécessaire.

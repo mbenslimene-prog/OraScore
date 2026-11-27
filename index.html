@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OraScore — Audit de santé Oracle en 2 minutes</title>
-<meta name="description" content="OraScore audite toutes vos bases Oracle (12.2 à 26ai) en 41 vérifications automatiques : score, solutions avec commandes, vue d'ensemble, alertes. Lecture seule, rien à installer.">
+<title>OraScore — Audit de santé Oracle sans Diagnostics Pack</title>
+<meta name="description" content="OraScore audite vos bases Oracle (12.2 à 26ai) sans Diagnostics Pack : 41 vérifications, score sur 100, commandes de correction, alertes. Essai gratuit 30 jours, sans formulaire.">
 <meta name="keywords" content="Oracle DBA, health check Oracle, Oracle 19c monitoring, Oracle audit, DBA tool, Oracle performance">
-<meta property="og:title" content="OraScore — Audit de santé Oracle en 2 minutes">
-<meta property="og:description" content="41 vérifications automatiques, score 0-100, solutions, alertes Email/Slack/Teams. Une licence couvre 7 à 100 bases selon l'offre.">
+<meta property="og:title" content="OraScore — Audit de santé Oracle sans Diagnostics Pack">
+<meta property="og:description" content="41 vérifications, score sur 100, commandes de correction, alertes e-mail/Slack/Teams. Aucune vue AWR/ASH sans Diagnostics Pack. Essai gratuit 30 jours.">
 <meta property="og:type" content="website">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -58,7 +58,10 @@ nav{position:sticky;top:0;z-index:100;background:rgba(15,23,42,.92);backdrop-fil
 h1{font-size:clamp(32px,5vw,56px);font-weight:800;color:#f1f5f9;line-height:1.15;letter-spacing:-.5px;max-width:760px;margin:0 auto 20px}
 h1 em{font-style:normal;color:var(--blue-light)}
 .hero-sub{font-size:clamp(15px,2vw,18px);color:var(--muted);max-width:560px;margin:0 auto 36px}
-.hero-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:56px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:16px}
+.hero-note{font-size:13.5px;color:var(--muted);max-width:620px;margin:0 auto 56px}
+.hero-note a,.preview-link a{color:var(--blue-light)}
+.preview-link{font-size:14px;margin-top:14px}
 .btn-primary{background:var(--blue);color:#fff;padding:13px 28px;border-radius:9px;text-decoration:none;font-weight:700;font-size:15px;transition:background .15s,transform .1s;display:inline-flex;align-items:center;gap:8px}
 .btn-primary:hover{background:#0e7490;transform:translateY(-1px)}
 .btn-secondary{background:transparent;color:var(--text);padding:13px 28px;border-radius:9px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--border);transition:border-color .15s,background .15s}
@@ -232,20 +235,21 @@ footer a{color:#38bdf8;text-decoration:none}
       <a href="#early">Early Adopter</a>
       <a href="#pourquoi">Pourquoi ce prix</a>
       <a href="#pricing">Tarifs</a>
-      <a href="#early" class="nav-cta">Early Adopter →</a>
+      <a href="https://github.com/orascore-io/telechargement/releases/latest/download/OraScore_Pro_v1.2.0_Portable.zip" class="nav-cta">Essai gratuit →</a>
     </div>
   </div>
 </nav>
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-badge"><span>NOUVEAU</span> <span class="os">Ora<span>Score</span></span> v1.2 — Oracle 12.2 → 19c+</div>
-  <h1>Audit de santé Oracle en <em>2 minutes</em>,<br>rapport professionnel inclus</h1>
-  <p class="hero-sub">41 vérifications automatiques, un score sur 100 et la solution de chaque problème. Toutes vos bases en un coup d'œil, alertes Email/Teams/Slack. Lecture seule, rien à installer.</p>
+  <div class="hero-badge"><span>NOUVEAU</span> <span class="os">Ora<span>Score</span></span> v1.2 — Oracle 12.2 → 26ai · essai gratuit 30 jours</div>
+  <h1>Auditez vos bases Oracle <em>sans Diagnostics Pack</em>,<br>sans risque en cas d'audit de licence</h1>
+  <p class="hero-sub">41 vérifications, un score sur 100 et les commandes exactes pour corriger, en français. Sans Diagnostics Pack déclaré, aucune vue AWR/ASH n'est interrogée. Ni agent, ni compte My Oracle Support : lecture seule, rien à installer.</p>
   <div class="hero-btns">
-    <a href="#early" class="btn-primary"><span>Devenir Early Adopter →</span></a>
-    <a href="#early" class="btn-secondary">Programme Early Adopter (gratuit)</a>
+    <a href="https://github.com/orascore-io/telechargement/releases/latest/download/OraScore_Pro_v1.2.0_Portable.zip" class="btn-primary"><span>Télécharger l'essai gratuit →</span></a>
+    <a href="/exemple/" class="btn-secondary">Voir un rapport exemple</a>
   </div>
+  <p class="hero-note">Sans formulaire · Windows et Linux · 116 Mo. Analyse complète pendant 30 jours (7 bases au plus), puis <span class="os">Ora<span>Score</span></span> continue en mode Lite (10 contrôles sur 41), sans rien bloquer. <a href="https://github.com/orascore-io/telechargement/releases/latest">Notes de version et empreinte SHA-256</a> · <a href="#early">Licence Équipe à vie : programme Early Adopter</a></p>
   <div class="hero-stats">
     <div class="stat"><div class="stat-num">41</div><div class="stat-label">Vérifications Oracle</div></div>
     <div class="stat"><div class="stat-num">9</div><div class="stat-label">Catégories couvertes</div></div>
@@ -302,6 +306,7 @@ footer a{color:#38bdf8;text-decoration:none}
       </div>
     </div>
   </div>
+  <div class="preview-link"><a href="/exemple/">Ouvrir un rapport complet (base de production anonymisée, 71/100) →</a></div>
 </section>
 
 <!-- PROBLEM -->
@@ -344,7 +349,7 @@ footer a{color:#38bdf8;text-decoration:none}
     <div class="features-grid">
       <div class="feat-card">
         <div class="feat-icon blue">📊</div>
-        <div class="feat-title">41 checks Oracle 12.2 → 19c+</div>
+        <div class="feat-title">41 checks Oracle 12.2 → 26ai</div>
         <div class="feat-desc">Instance, Stockage, Performance, Mémoire, Backup, Data Guard, Sécurité, Objets, OS. Toutes les dimensions critiques couvertes. Lecture seule : aucune modification de vos bases.</div>
       </div>
       <div class="feat-card">
@@ -498,7 +503,7 @@ footer a{color:#38bdf8;text-decoration:none}
     <div class="steps">
       <div class="step">
         <div class="step-num">1</div>
-        <div class="step-title">Décompresser</div>
+        <div class="step-title">Télécharger et décompresser</div>
         <div class="step-desc">Où vous voulez. Ni droits administrateur, ni internet, ni Oracle Client.</div>
         <div class="step-code">C:\OraScore\</div>
       </div>
@@ -526,6 +531,7 @@ footer a{color:#38bdf8;text-decoration:none}
       <h2>10 licences <span class="os">Ora<span>Score</span></span> Équipe<br>offertes à vie aux premiers DBA</h2>
       <p style="color:var(--muted);margin-bottom:0">Je cherche 10 DBA Oracle pour tester l'outil sur leurs bases en exploitation et me donner un retour honnête. <b>Installation en 15 minutes.</b> En échange, une licence Équipe (jusqu'à 25 bases) à vie — offerte.</p>
       <p style="font-size:13.5px;color:var(--muted);margin-bottom:0">Ce que je demande en échange : tester sur au moins une de vos bases Oracle en exploitation et partager un retour (bugs trouvés, suggestions, témoignage si satisfait).</p>
+      <p style="font-size:13.5px;color:var(--muted);margin-bottom:0">Vous avez déjà installé l'essai gratuit ? Rien à réinstaller : la clé reçue remplace « EVALUATION », vos bases et vos rapports sont conservés.</p>
       <form class="early-form" id="early-form">
         <input class="early-input" type="text" required maxlength="80" placeholder="Prénom" id="early-prenom" autocomplete="given-name">
         <input class="early-input" type="text" required maxlength="80" placeholder="Nom" id="early-nom" autocomplete="family-name">
@@ -590,7 +596,7 @@ footer a{color:#38bdf8;text-decoration:none}
   <div class="section-inner" style="text-align:center">
     <div class="section-tag">Tarifs</div>
     <h2>Simple et transparent</h2>
-    <p class="section-sub" style="margin:0 auto 48px">Licence annuelle selon le nombre de bases. Une base RAC (toutes ses instances) ou une CDB avec toutes ses PDB compte pour <b>une</b> base ; une standby Data Guard compte à part.<br>Ouverture des ventes prochainement — en attendant, rejoignez les Early Adopters.</p>
+    <p class="section-sub" style="margin:0 auto 48px">Licence annuelle selon le nombre de bases. Une base RAC (toutes ses instances) ou une CDB avec toutes ses PDB compte pour <b>une</b> base ; une standby Data Guard compte à part.<br>Ouverture des ventes prochainement — en attendant, essayez gratuitement 30 jours ou rejoignez les Early Adopters.</p>
     <div class="pricing-grid" style="max-width:980px">
       <div class="price-card">
         <div class="price-name">Solo</div>
@@ -661,6 +667,8 @@ footer a{color:#38bdf8;text-decoration:none}
   <div style="margin-bottom:10px">
     <span class="os">Ora<span>Score</span></span> &nbsp;|&nbsp;
     <a href="#pricing">Tarifs</a> &nbsp;|&nbsp;
+    <a href="https://github.com/orascore-io/telechargement/releases/latest/download/OraScore_Pro_v1.2.0_Portable.zip">Télécharger l'essai gratuit</a> &nbsp;|&nbsp;
+    <a href="/exemple/">Rapport exemple</a> &nbsp;|&nbsp;
     <a href="#early">Programme Early Adopter</a> &nbsp;|&nbsp;
     <a href="mailto:support@orascore.io">Contact</a> &nbsp;|&nbsp;
     <a href="/mentions-legales/">Mentions légales et confidentialité</a>

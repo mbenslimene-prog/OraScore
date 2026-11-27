@@ -61,7 +61,6 @@ function acceptesProfil(c) {
 function afficher() {
   const C = D.candidatures, Lc = D.licences;
   const warn = [];
-  if (!D.driveConfigure) warn.push("Variable <b>DRIVE_URL</b> absente dans Vercel : l'e-mail d'acceptation ne peut pas être préparé.");
   if (!D.clesConfigurees) warn.push("Variable <b>EA_KEYS</b> absente dans Vercel : les clés de licence ne peuvent pas être envoyées.");
   $("cfgWarn").innerHTML = warn.map((w) => `<div class="warn">${w}</div>`).join("");
   const n = (f) => C.filter(f).length;
