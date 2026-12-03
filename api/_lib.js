@@ -116,7 +116,7 @@ Clé : ${cleLicence(numero)}
 Vous avez déjà installé l'essai gratuit ? Inutile de retélécharger : relancez 1_DEMARRER_OraScore.bat, décochez « Version d'évaluation » et saisissez ce titulaire et cette clé (sous Linux : dans app/config/licence.yaml, à la place de EVALUATION). Vos bases et vos rapports sont conservés.
 
 3. Installer
-- Windows : décompressez le ZIP, puis double-cliquez sur 1_DEMARRER_OraScore.bat. Laissez l'assistant vous guider : licence, déclaration de vos bases, test de connexion, première analyse, planification. Aucune installation ni droit d'administrateur nécessaire.
+- Windows : AVANT de décompresser, faites un clic droit sur le ZIP → Propriétés → cochez « Débloquer » → OK (sans cela, le Contrôle intelligent des applications de Windows 11 bloque le lanceur). Décompressez ensuite le ZIP, puis double-cliquez sur 1_DEMARRER_OraScore.bat. Laissez l'assistant vous guider : licence, déclaration de vos bases, test de connexion, première analyse, planification. Aucune installation ni droit d'administrateur nécessaire.
 - Linux : décompressez le ZIP sur le serveur, puis lancez : bash linux/install_linux.sh
 Le guide d'installation (PDF) et le fichier LISEZ-MOI.txt sont dans le ZIP.
 
