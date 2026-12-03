@@ -62,3 +62,11 @@ async function submitEarly(ev) {
 }
 
 document.getElementById('early-form').addEventListener('submit', submitEarly);
+
+// Vidéo de démo : arrêtée (avec ses boutons) si le visiteur a demandé de réduire les animations
+const demo = document.querySelector('.demo-video');
+if (demo && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  demo.removeAttribute('autoplay');
+  demo.pause();
+  demo.controls = true;
+}
