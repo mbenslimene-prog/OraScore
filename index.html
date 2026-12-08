@@ -115,11 +115,11 @@ h2{font-size:clamp(26px,3.5vw,38px);font-weight:800;color:#f1f5f9;line-height:1.
 
 /* HOW IT WORKS */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;position:relative}
-.step{text-align:center;padding:0 12px}
+.step{text-align:center;padding:0 12px;display:flex;flex-direction:column}
 .step-num{width:48px;height:48px;border-radius:50%;background:rgba(8,145,178,.15);border:2px solid var(--blue);color:var(--blue-light);font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
 .step-title{font-size:15px;font-weight:700;color:#f1f5f9;margin-bottom:8px}
-.step-desc{font-size:13px;color:var(--muted)}
-.step-code{background:var(--bg2);border:1px solid var(--border);border-radius:7px;padding:8px 14px;font-family:'Consolas','Courier New',monospace;font-size:13px;color:var(--blue-light);margin-top:12px;text-align:left}
+.step-desc{font-size:13px;color:var(--muted);margin-bottom:12px}
+.step-code{background:var(--bg2);border:1px solid var(--border);border-radius:7px;padding:8px 14px;font-family:'Consolas','Courier New',monospace;font-size:13px;color:var(--blue-light);margin-top:auto;text-align:left}
 
 /* EARLY ADOPTERS */
 .early-bg{background:linear-gradient(135deg,#0c2340 0%,#0f172a 50%,#1a0a2e 100%);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
@@ -230,7 +230,7 @@ footer a{color:#38bdf8;text-decoration:none}
   <div class="hero-stats">
     <div class="stat"><div class="stat-num">41</div><div class="stat-label">Vérifications Oracle</div></div>
     <div class="stat"><div class="stat-num">9</div><div class="stat-label">Catégories couvertes</div></div>
-    <div class="stat"><div class="stat-num">&lt;2min</div><div class="stat-label">Temps d'analyse</div></div>
+    <div class="stat"><div class="stat-num">&lt;&nbsp;2&nbsp;min</div><div class="stat-label">Temps d'analyse</div></div>
     <div class="stat"><div class="stat-num">0</div><div class="stat-label">Installation requise</div></div>
     <div class="stat"><div class="stat-num">7 à 100</div><div class="stat-label">Bases par licence</div></div>
   </div>
@@ -241,7 +241,7 @@ footer a{color:#38bdf8;text-decoration:none}
            width="1264" height="728" autoplay muted loop playsinline preload="auto"
            aria-label="Démonstration : installation d'OraScore, test de connexion et première analyse, en 30 secondes (accéléré)"></video>
   </div>
-  <div class="demo-caption">Vraie installation, accélérée : licence d'essai, déclaration de la base, test de connexion, première analyse.</div>
+  <div class="demo-caption">Vraie installation sur une base de test, accélérée : licence d'essai, déclaration de la base, test de connexion, première analyse.</div>
   <div class="preview-link"><a href="/exemple/">Ouvrir un rapport complet (base de production anonymisée, 71/100) →</a></div>
 </section>
 
@@ -249,7 +249,7 @@ footer a{color:#38bdf8;text-decoration:none}
 <section>
   <div class="section-inner">
     <div class="section-tag">Le problème</div>
-    <h2>Le DBA qui part en weekend<br>ne dort pas toujours bien</h2>
+    <h2>Le DBA qui part en week-end<br>ne dort pas toujours bien</h2>
     <p class="section-sub">Surveiller une base Oracle en production, c'est jongler avec des dizaines de vues V$, des scripts écrits en urgence, et des outils de supervision facturés par instance — chaque PDB comptée.</p>
     <div class="problem-grid">
       <div class="problem-card">
@@ -260,7 +260,7 @@ footer a{color:#38bdf8;text-decoration:none}
       <div class="problem-card">
         <div class="problem-icon">💸</div>
         <div class="problem-title">Outils enterprise hors de prix</div>
-        <div class="problem-desc">OEM Grid Control, Foglight, SolarWinds — des licences à 5 figures pour des PME qui ont juste besoin de savoir si la base va bien.</div>
+        <div class="problem-desc">Enterprise Manager et ses packs, Foglight, SolarWinds — des licences à 5 figures pour des PME qui ont juste besoin de savoir si la base va bien.</div>
       </div>
       <div class="problem-card">
         <div class="problem-icon">🔒</div>
@@ -268,9 +268,9 @@ footer a{color:#38bdf8;text-decoration:none}
         <div class="problem-desc">Les bases de production sont isolées. Pas de cloud, pas d'agent externe, pas de SaaS — les outils modernes ne rentrent pas.</div>
       </div>
       <div class="problem-card">
-        <div class="problem-icon">⏰</div>
-        <div class="problem-title">Audit manuel chronophage</div>
-        <div class="problem-desc">Un audit Oracle complet à la main prend 3 à 4 heures. Et il faut recommencer chaque semaine pour être tranquille.</div>
+        <div class="problem-icon">🔕</div>
+        <div class="problem-title">Pas de mail = pas de souci ?</div>
+        <div class="problem-desc">Les scripts maison se taisent quand tout va bien… mais aussi quand le cron ne tourne plus, que le relais mail a changé ou qu'une nouvelle PDB n'est surveillée par personne.</div>
       </div>
     </div>
   </div>
@@ -311,7 +311,7 @@ footer a{color:#38bdf8;text-decoration:none}
       <div class="feat-card">
         <div class="feat-icon blue">🎯</div>
         <div class="feat-title">Score 0-100 + solutions</div>
-        <div class="feat-desc">Chaque check en anomalie inclut les commandes SQL/RMAN exactes pour corriger. Pas juste un "WARNING" — une solution immédiatement actionnable.</div>
+        <div class="feat-desc">Chaque check en anomalie inclut les commandes SQL/RMAN exactes pour corriger. Pas juste un « WARNING » — une solution immédiatement actionnable.</div>
       </div>
       <div class="feat-card">
         <div class="feat-icon orange">⚙️</div>
@@ -447,13 +447,13 @@ footer a{color:#38bdf8;text-decoration:none}
         <div class="step-num">2</div>
         <div class="step-title">Lancer l'assistant</div>
         <div class="step-desc">Vos bases, le test de connexion, les heures d'analyse et les alertes : tout se saisit à l'écran.</div>
-        <div class="step-code">1_DEMARRER_OraScore.bat</div>
+        <div class="step-code">Windows : 1_DEMARRER_OraScore.bat</div>
       </div>
       <div class="step">
         <div class="step-num">3</div>
         <div class="step-title">Analyser</div>
         <div class="step-desc">Le premier rapport s'ouvre automatiquement. Ensuite, <span class="os">Ora<span>Score</span></span> analyse aux heures choisies et vous alerte en cas de problème.</div>
-        <div class="step-code">Linux : ./orascore.sh --html</div>
+        <div class="step-code">Rapport HTML + alertes e-mail · Teams · Slack</div>
       </div>
     </div>
   </div>
@@ -465,7 +465,7 @@ footer a{color:#38bdf8;text-decoration:none}
     <div class="early-inner">
       <div class="early-badge">🎁 Programme Early Adopter — Places limitées</div>
       <h2>10 licences <span class="os">Ora<span>Score</span></span> Équipe<br>offertes à vie aux premiers DBA</h2>
-      <p style="color:var(--muted);margin-bottom:0">Je cherche 10 DBA Oracle pour tester l'outil sur leurs bases en exploitation et me donner un retour honnête. <b>Installation en 15 minutes.</b> En échange, une licence Équipe (jusqu'à 25 bases) à vie — offerte.</p>
+      <p style="color:var(--muted);margin-bottom:0">Je cherche 10 DBA Oracle pour tester l'outil sur leurs bases en exploitation et me donner un retour honnête. <b>Mise en place en 15 minutes, création du compte Oracle de lecture comprise.</b> En échange, une licence Équipe (jusqu'à 25 bases) à vie — offerte.</p>
       <p style="font-size:13.5px;color:var(--muted);margin-bottom:0">Ce que je demande en échange : tester sur au moins une de vos bases Oracle en exploitation et partager un retour (bugs trouvés, suggestions, témoignage si satisfait).</p>
       <p style="font-size:13.5px;color:var(--muted);margin-bottom:0">Vous avez déjà installé l'essai gratuit ? Rien à réinstaller : la clé reçue remplace « EVALUATION », vos bases et vos rapports sont conservés.</p>
       <form class="early-form" id="early-form">
